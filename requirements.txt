@@ -1,0 +1,12 @@
+streamlit>=1.50
+ultralytics>=8.4
+roboflow
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+onnx
+onnxruntime
+
